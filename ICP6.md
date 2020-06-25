@@ -52,6 +52,6 @@ All scores are togetherly displayed here.
 ![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/ICP6/screenshots/allscores.JPG)
 ***
 **Visualize Results** 
+Three Clusters are visualized in three different colours below.
 
 ![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/ICP6/screenshots/plot.JPG)
-Three Clusters are visualized in three different colours below.
