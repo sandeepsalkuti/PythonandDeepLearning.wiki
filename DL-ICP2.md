@@ -30,13 +30,15 @@ Below are screenshots of output code samples
 
 In this task initially build of network and data processing is same as task-1, additionally plotted one image in the test data after data reading is done and at the end based on model created predicting our model on the one of image from test data and printing predicted value to screen. Below is the working code attached.
 
-![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task1-1.JPG)
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task2-3.JPG)
 
-![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task1-1.JPG)
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task2-4.JPG)
 
 Below are screenshots of output code samples
 
-![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task1-1.JPG)
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task2-1.JPG)
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task2-2.JPG)
 
 ***
 
@@ -44,9 +46,15 @@ Below are screenshots of output code samples
 
 **Solution:**
 
-Here in this task till building model is similar to task-1 but at the time of creating network compiling my model with different non linear activation functions like 'tanh', 'sigmoid' and checking how accuracy changes.Accuracy value has been decreased on the tes data with adding these activation functions. Below is the screenshot of working code.
+Here in this task till building model is similar to task-1 but at the time of creating network compiling my model with different non linear activation functions like 'tanh', 'sigmoid' and checking how accuracy changes.**Accuracy value has been increased a bit and loss has been decreased on with adding these activation functions**. Below is the screenshot of working code.
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task3-2.JPG)
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task3-3.JPG)
 
 Below are the screenshots of output code samples.
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task3-1.JPG)
 
 ***
 
@@ -54,6 +62,12 @@ Below are the screenshots of output code samples.
 
 **Solution:**
 
-Earlier in task-1 i have done scaling to both training and testing data so that it matches with input data format but in this task i removed scaling and applied raw data for the model and checked accuracy it has been remained same before and after scaling.Below is the screenshot of working code.
+Earlier in task-1 i have done scaling to both training and testing data so that it matches with input data format but in this task i removed scaling and applied raw data for the model and checked **accuracy it has been decreased from previous and loss has been increased without scaling**.Below is the screenshot of working code.
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task4-2.JPG)
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task4-3.JPG)
 
 Below is the screenshot of output code.
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL_ICP2/screenshots/task4-1.JPG)
