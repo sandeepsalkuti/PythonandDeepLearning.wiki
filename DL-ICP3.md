@@ -17,8 +17,12 @@ Three main problems identified while executing code are:
 3.I have changed activation function from 'sigmoid' to 'softmax' as it is multi class classification problem softmax works better and yields better results.
 Upon updating above three problems code works fine and working code is attached below.
 
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP3/screenshots/task1-1.JPG)
+
 
 Output results are attached below.
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP3/screenshots/task1-2.JPG)
 
 ***
 
@@ -28,7 +32,11 @@ Output results are attached below.
 
 In this task everything is similar to task one before here we tokenize the data and get vocabulary words from that then applying pad_sequences to ensure all sequence has same length. Then added embedding layer before adding dense layer to network and checked for accuracy score how they have changed. Below is working code snapshot.
 
-Below is snapshot for output samples where loss and accuracy compared with before adding embedded layer.
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP3/screenshots/task2-1.JPG)
+
+Below is snapshot for output samples **where loss and accuracy values are decreased compared with before adding embedded layer.**
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP3/screenshots/task2-2.JPG)
 
 ***
 
@@ -38,7 +46,11 @@ Below is snapshot for output samples where loss and accuracy compared with befor
 
 Here I changed dataset to fetch_20newsgroups and applied same code as task-2. Then checked for accuracy changes happened. Below is the screenshot of working code.
 
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP3/screenshots/task3-1.JPG)
+
 Below is screenshot for output sample.
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP3/screenshots/task3-2.JPG)
 
 ***
 
@@ -50,4 +62,14 @@ Below is screenshot for output sample.
 
 In this task plotted loss and accuracy using history object and checked predicted value. Performed this on word embedded program and below are plots and predicted value.
 
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP3/screenshots/task4.JPG)
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP3/screenshots/task4-1.JPG)
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP3/screenshots/task4-2.JPG)
+
  Performed this on fetch_20newsgroups program and below are plots and predicted value.
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP3/screenshots/task4-3.JPG)
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP3/screenshots/task4-4.JPG)
