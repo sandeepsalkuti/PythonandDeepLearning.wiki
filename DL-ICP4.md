@@ -47,7 +47,7 @@
 
 **Solution:**
 
-In this task initially imported all required libraries from keras then loaded **cifar10** dataset which contains 60,000 different images where each image is of similar size like 32*32*3. Normalized the data and did one hot encoding to transform output variable into binary. Structuring using convolutional layers, drop out to ensure our model not falls in overfitting then followed by max pooling and at end flattening  network to fully connected network so we can make further predictions. Now compiling our model and fitting with data. Checking accuracy score and plotting loss & accuracy plots so we can compare scores after adding more layers. As per task now adding more layers accordingly and checking accuracy score we observe that score has been increased from to . Below is screenshot of working code.
+In this task initially imported all required libraries from keras then loaded **cifar10** dataset which contains 60,000 different images where each image is of similar size like 32*32*3. Normalized the data and did one hot encoding to transform output variable into binary. Structuring using convolutional layers, drop out to ensure our model not falls in overfitting then followed by max pooling and at end flattening  network to fully connected network so we can make further predictions. Now compiling our model and fitting with data. Checking accuracy score and plotting loss & accuracy plots so we can compare scores after adding more layers. As per task now adding more layers accordingly and checking accuracy score we observe that score has been decreased from 59.57% to 51.34%. Below is screenshot of working code.
 
 Below is screenshot of output sample.
 
