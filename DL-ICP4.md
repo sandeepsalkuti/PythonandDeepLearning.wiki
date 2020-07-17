@@ -81,6 +81,8 @@ Below is the output predicted test images.
 
 After building the model Visualized loss and accuracy using history object from the model. We can compare plots of loss and accuracy using history object before adding more layers and later. Below is working code for plot and plot diagrams.
 
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP4/Screenshots1/11.JPG)
+
 ***
 
 **Bonus Task**
@@ -89,3 +91,7 @@ After building the model Visualized loss and accuracy using history object from 
 Model has been saved into HDF5 file which contains models complete architecture, compile() info and weight values. Below is sample code attached.
 
 ![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP4/Screenshots1/10.JPG)
+
+Below is how file has been save.
+
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP4/Screenshots1/12.JPG)
