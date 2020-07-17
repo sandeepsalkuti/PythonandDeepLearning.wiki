@@ -69,9 +69,10 @@ Before predicting images from test data I saved prepared model and loaded saved 
 
 Below is the output predicted test images.
 
-![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP4/Screenshots1/3.JPG)
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP4/Screenshots1/8.JPG)
 
-![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP4/Screenshots1/3.JPG)
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP4/Screenshots1/9.JPG)
+
 ***
 
 **Problem-3: Visualize Loss and Accuracy using the history object**
@@ -87,3 +88,4 @@ After building the model Visualized loss and accuracy using history object from 
 
 Model has been saved into HDF5 file which contains models complete architecture, compile() info and weight values. Below is sample code attached.
 
+![](https://github.com/sandeepsalkuti/PythonandDeepLearning/blob/master/DL-ICP4/Screenshots1/10.JPG)
