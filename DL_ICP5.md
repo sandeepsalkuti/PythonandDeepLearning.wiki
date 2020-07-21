@@ -6,7 +6,7 @@
 **Problem-1.Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)**
 
 **Solution:**
-In this initially all required libraries are imported from keras then dataset is read as it contains unnecessary columns keeping only required columns and performing pre-processing on required columns like converting all data to lower and neglecting all except a-zA-Z0-9 using regular expression. from iterating over data replacing retweets with empty space. Then vectorizing data and creating our network using embedding layer and LSTM layer. Using Label encoder and converting to categorical values now fitting data to model and checking accuracy score and saving our model. Below is the working code snapshots.
+In this initially all required libraries are imported from keras then dataset is read as it contains unnecessary columns keeping only required columns and performing pre-processing on required columns like converting all data to lower and neglecting all except a-zA-Z0-9 using regular expression. from iterating over data replacing retweets with empty space. Then vectorizing data and creating our network using embedding layer and LSTM layer. Using Label encoder and converting to categorical values now fitting data to model and checking **accuracy score which is 0.68** and saving our model. Below is the working code snapshots.
 
 For this task I am again reloading the model and passing sentence to predict whether it is positive or negative or neutral statement. Below is the working code and output screenshot which states it is positive statement.
 
